@@ -22,7 +22,7 @@ Page content is basically a String. This is parsed by the _rd.util.widget.parser
 This parser looks for references of a plugin with arguments and then initializes the corresponding widget with those arguments.
 For instance the putting the string _`[[jCMS:testPlugin{"title":"bla bla titel", "divContent":"div contents"}]]`_ in the page content indicates that the testPlugin must be initialized with the corresponding title and divcontent attributes. 
 Also the javascript and css files defined in the corresponding Widget class are added to the page header.
-This css files allows for specific styles for your plugin, the js file can for instance enable ajax behaviour for your plugin. TODO in case you want to use ajax ... how to go about adding the server part?? See pageComments plugin for information.
+This css files allows for specific styles for your plugin, the js file can for add enable dynamic behaviour to your plugin. 
 
 
 # List of plugins
